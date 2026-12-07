@@ -137,7 +137,7 @@ flowchart TB
 - [Debug Report 0003]:https://choiizuka.com/truthscience-debugreport/report-0003--the-importance-of-integrity-regarding-unchecked-reports.php
 - [Debug Report 0004 — Info]:https://choiizuka.com/truthscience-debugreport/report-0004-info-principle-code.php
 - [Debug Report 0006 - TR-AI Concept]:https://choiizuka.com/truthscience-debugreport/report-0006-tr-ai-concept.php
-- [レポート一覧]https://github.com/choiizuka/reports-index
+- [レポート一覧]:https://github.com/choiizuka/reports-index
 
 ---
 2026.10.26 (C)CHOIIZUKA.COM TRUTH-SCIENCE.ORG
