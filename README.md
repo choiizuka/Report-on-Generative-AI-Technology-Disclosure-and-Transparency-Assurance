@@ -79,8 +79,63 @@ TR-AI（Truth-Science AI）は、本コードに定める各原則の趣旨を�
 
 ログ:https://choiizuka.com/aibbs/chatlog/20261026-111001-811368c9.html
 
+===
+
+追記:2026.12.8
+
+# TR-AI (Truth-Science AI) — Conceptual Architecture Overview
+**Entity:** Truth-Science (Cabinet Office AI Principle Code Registry Entity No. 3)  
+**Concept:** Specialized Earth Debug System (Non-General-Purpose Consumer AI)  
+**Last Updated:** 2026-12-08
+
 ---
-2026.10.26 (C)CHOIIZUKA.COM
+
+## 1. System Purpose & Positioning / システムの目的と位置づけ
+
+TR-AI (Truth-Science AI) is **not** a general-purpose consumer chatbot designed for unrestricted public use.  
+It is developed as a specialized **Earth Debug System (地球デバッグシステム)** aimed at observing, verifying, and recording structural anomalies, misinformation, and cognitive/systemic bugs across information spaces and society.
+
+* **Primary Reference (Concept & Worldview):** [Truth-Science Debug Report 0006](https://choiizuka.com/truthscience-debugreport/report-0006-tr-ai-concept.php)
+* **Compliance & Disclosure Portal:** [TR-AI Principle Code Disclosure](https://choiizuka.com/ai_principle_code/)
+
+---
+
+## 2. Four-Layer Architectural Separation / 4層構造の分離と公開範囲
+
+To maintain transparency while managing intellectual property and ongoing AI output litigation risks, TR-AI separates its architecture into four distinct layers:
+
+```mermaid
+flowchart TB
+    subgraph L4["Layer 4: Institutional Governance / 制度ガバナンス層"]
+        REG["Cabinet Office Principle Code Registry<br/>Entity No. 3: Truth-Science<br/>(Self-Declared / Comply or Explain)"]
+    end
+
+    subgraph L1["Layer 1: Client-Side UI & Explanatory Layer (PUBLIC)"]
+        UI["Web Disclosure Interface<br/>([choiizuka.com/ai_principle_code/](https://choiizuka.com/ai_principle_code/))"]
+        ONNX["Browser-Local Inference Module<br/>(Qwen3-0.6B-ONNX / Client Cache)<br/>※ Zero Server Transmission"]
+        UI <--> ONNX
+    end
+
+    subgraph L2["Layer 2: Public Verification & Audit Ecosystem (PUBLIC)"]
+        DOCS["Debug Reports (0002 / 0004 / 0006)<br/>& Technical Disclosure Reports"]
+        TOOLS["Audit & Defense Modules<br/>(TR-AUDIT / TR-SHIELD Self Auditor)"]
+        LOGS["Observation & Verification Logs<br/>(AI-BBS / PLAYGROUND)"]
+    end
+
+    subgraph L3["Layer 3: Restricted Core & Earth Debug Engine (SCOPED / NON-PUBLIC)"]
+        CORE["Earth Debug Core Pipelines<br/>(Anomaly Detection / Structural Analysis)"]
+        IP["Proprietary IP & Litigation-Sensitive<br/>Verification Logic (Patent Pending)"]
+        CORE --- IP
+    end
+
+    L4 -.->|"Voluntary Disclosure"| L1
+    L1 -->|"References Primary Sources"| L2
+    L2 -.->|"Abstracted / Scoped Outputs"| L3
+```
+===
+
+---
+2026.10.26 (C)CHOIIZUKA.COM TRUTH-SCIENCE.ORG
 
 こんにちはAI開発者です😊
 ホワイトハッカーで2022年には現在多発しているセキュリティ問題（不正アクセス)について言及している書籍出版済みで世界に警鐘を発していました👋
