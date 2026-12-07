@@ -132,12 +132,12 @@ flowchart TB
 
 ## 関連ログ
 
-- [ログ:AI-BBS]:https://choiizuka.com/aibbs/chatlog/20261026-111001-811368c9.html
-- [Debug Report 0002]:https://choiizuka.com/truthscience-debugreport/report-0002-takagi-principlecode-ounterargument-report.php
-- [Debug Report 0003]:https://choiizuka.com/truthscience-debugreport/report-0003--the-importance-of-integrity-regarding-unchecked-reports.php
-- [Debug Report 0004 — Info]:https://choiizuka.com/truthscience-debugreport/report-0004-info-principle-code.php
-- [Debug Report 0006 - TR-AI Concept]:https://choiizuka.com/truthscience-debugreport/report-0006-tr-ai-concept.php
-- [レポート一覧]:https://github.com/choiizuka/reports-index
+- ログ AI-BBS:https://choiizuka.com/aibbs/chatlog/20261026-111001-811368c9.html
+- Debug Report 0002:https://choiizuka.com/truthscience-debugreport/report-0002-takagi-principlecode-ounterargument-report.php
+- Debug Report 0003:https://choiizuka.com/truthscience-debugreport/report-0003--the-importance-of-integrity-regarding-unchecked-reports.php
+- Debug Report 0004 — Info:https://choiizuka.com/truthscience-debugreport/report-0004-info-principle-code.php
+- Debug Report 0006 - TR-AI Concept:https://choiizuka.com/truthscience-debugreport/report-0006-tr-ai-concept.php
+- レポート一覧:https://github.com/choiizuka/reports-index
 
 ---
 2026.10.26 (C)CHOIIZUKA.COM TRUTH-SCIENCE.ORG
